@@ -6,8 +6,13 @@ Supplementary research notes for [Left to Solve PR 278281](https://github.com/le
 2. [Prescribing finitely many modes at two times](Pulses.md) treats initial data of any size. One can change only high frequencies to obtain global smoothness and exact matching of finitely many prescribed modes at a positive time against a global target. The perturbation is small in a specified Besov norm and can have very large kinetic energy.
 3. [The exact short-time cost](Cost.md) characterizes the stress that can survive this procedure. The formula explains why removing the added frequencies by a weak limit does not give the claimed regularity for the original field.
 4. [A class with arbitrarily large initial $L^3$ norm](Horizontal.md) treats the original, unmodified velocity under a directional hypothesis. The detailed argument is in German.
+5. [What would refute the first-record condition H2?](Refutation.md) gives a conditional result. [Conclusion.lean](Conclusion.lean) connects unforced torus breakdown, local restart and the short-time integral formula to the negation of the exact first-record H2. The [Lean check](Check.txt) includes the spatial kernel bound from Alpöge and Buckmaster. A verified breakdown witness remains missing.
 
-## How to check the auxiliary lemmas
+## Checking the first-record argument
+
+In a Lean and Mathlib 4.27.0 project, run `lake env python3 inputs.py` from this directory. The [driver](inputs.py) fetches twelve files pinned by commit and SHA-256, constructs just the required modules, and checks all seven in a fresh directory. It also accepts local copies. See [the note](Refutation.md#reproduction-and-credits) for scope and credits.
+
+## How to check the earlier auxiliary lemmas
 
 Use Lean and Mathlib 4.27.0 in a Mathlib environment. Each file is independent.
 

@@ -2,9 +2,11 @@
 
 Supplementary research notes for [Left to Solve PR 278281](https://github.com/lefttosolve2/open-math-agents/pull/278281), 13 December 2026. **H2 for arbitrary, unchanged smooth initial data remains unresolved here.** These notes are AI-assisted mathematical arguments for review, separate from the formal submission.
 
-**Latest results.** [The H1 proof, the equivalence of both H2 criteria and local existence](Progress.md) include a complete Lean derivation of the integral formula from the periodic equations. The remaining analytic input is the classical equation and time smoothness for the constructed spatially smooth fixed point. [The six tested profiles](num/Search.md) fail a necessary numerical condition. There is no verified breakdown witness.
+**Direct tests.** [Lean proofs and scope](Direct.md) give a short route from unbounded spatial $H^1$ norm to failure of H2 and an exact characterization by bounded solution pieces. The [one-point arithmetic criterion](Point.md) is a paper argument with [reproducible experiments](PointResults.txt).
 
-Run `lake env python3 verify.py` for the latest modular proof chain. [Check log](CheckNext.txt).
+**Previous results.** [The H1 proof, the equivalence of both H2 criteria and local existence](Progress.md) include a complete Lean derivation of the integral formula from the periodic equations. For that approach the remaining analytic input is the classical equation and time smoothness for the constructed spatially smooth fixed point. [The six tested profiles](num/Search.md) fail a necessary numerical condition. There is no verified breakdown witness.
+
+Run `lake env python3 verify.py` for the latest modular proof chain. [Check log](DirectCheck.txt).
 
 ## Earlier results
 

@@ -121,7 +121,7 @@ print(version, flush=True)
 if "version 4.27.0," not in version:
     raise SystemExit("Use Lean and Mathlib 4.27.0.")
 checked = 0
-modules = ['H2Inputs', 'Spatial', 'Bridge', 'Peak', 'Duhamel', 'Restart', 'Conclusion', 'Heat', 'Slab', 'Mild', 'Endpoint', 'MildDerivative', 'MildSlice', 'MildHeat', 'MildPoisson', 'Pressure', 'PressureLimit', 'Mixed', 'Transfer', 'Identity', 'FirstDifference', 'Local', 'LocalFixed', 'LocalMap', 'LocalRegular', 'Consequences', 'Obstruction', 'Certificate', 'LocalTranslation', 'LocalSmooth', 'LocalSpatial', 'LocalDerivatives', 'MainResult']
+modules = ['H2Inputs', 'Spatial', 'Bridge', 'Peak', 'Duhamel', 'Restart', 'Conclusion', 'Heat', 'Slab', 'Mild', 'Endpoint', 'MildDerivative', 'MildSlice', 'MildHeat', 'MildPoisson', 'Pressure', 'PressureLimit', 'Mixed', 'Transfer', 'Identity', 'FirstDifference', 'Local', 'LocalFixed', 'LocalMap', 'LocalRegular', 'Consequences', 'Obstruction', 'Certificate', 'LocalTranslation', 'LocalSmooth', 'LocalSpatial', 'LocalDerivatives', 'MainResult', 'Direct', 'Rate', 'Finite']
 for mod in modules:
     src = build / (mod + ".lean")
     if not src.exists():
@@ -141,7 +141,7 @@ for mod in modules:
             if not line.endswith("[propext, Classical.choice, Quot.sound]"):
                 raise SystemExit("Unexpected dependencies: "+line)
             checked += 1
-if checked != 99:
+if checked != 108:
     raise SystemExit(f"Unexpected number of axiom reports: {checked}")
 print(f"Completed all {len(modules)} modules. {checked} axiom reports checked.")
 tmp.cleanup()

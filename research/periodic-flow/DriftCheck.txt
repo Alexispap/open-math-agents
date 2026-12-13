@@ -1,0 +1,3 @@
+'Drift.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.false_peak' depends on axioms: [propext]

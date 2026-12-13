@@ -1,0 +1,176 @@
+H2Inputs.lean c55669da4f70d38401a2f868f989146ed2a42a7c16e7ef6339705cb48ac27e2b
+Spatial.lean 3d4f0be3749a79cd6cc6a494cd6bb87353111f6844c7deae3c50aaf3a73ea6bc
+Lean (version 4.27.0, arm64-apple-darwin24.6.0, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+H2Inputs c55669da4f70d38401a2f868f989146ed2a42a7c16e7ef6339705cb48ac27e2b
+Spatial 3d4f0be3749a79cd6cc6a494cd6bb87353111f6844c7deae3c50aaf3a73ea6bc
+Bridge 51d0e97269ae711c5ebfea09237b68e9cface9a6f7265fdcd7280304a13ba99c
+'FirstRecordBridge.toSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordBridge.unitFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordBridge.records_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordBridge.records_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordBridge.not_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordBridge.not_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+Peak 5b1474306dceb33864ba0ffbc7ba9803f33cdcc1083793f005663e0f00a5019d
+'Peak.steep_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.not_h2_of_record_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.not_h2_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.not_h2_of_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.not_h2_of_short_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Duhamel 74e31f0eb539df6b5b28e9a3c99d55af22857aad23c57269622e1dd349bd7ad9
+'Duhamel.stress_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duhamel.stress_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duhamel.time_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duhamel.time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duhamel.not_h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Restart c06b065134dfe673d94c1229efc59f0602e338ba89447012ab38888d3fa27bbd
+'Restart.Family.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.Family.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.alternative_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.flow_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart.large_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conclusion d4e700efbdf4f14f5bb35a27618c1a5a17e878648f2b312ee93806f45bc792a7
+FirstRecordConclusion.one_trajectory (f : Peak.Flow) (formula : Duhamel.OnFlow f FirstRecordConclusion.signedKernel) :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2
+FirstRecordConclusion.not_first_record_H2 (breakdown : Breakdown.BreakdownOnTorus) (localData : Restart.LocalTheory)
+  (mild : FirstRecordConclusion.MildAtFiniteEnd) :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2
+FirstRecordConclusion.exact_criterion (mild : ∀ (f : Peak.Flow), Duhamel.OnFlow f FirstRecordConclusion.signedKernel) :
+  OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ FirstRecordBridge.BoundedSpeed
+'FirstRecordConclusion.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordConclusion.one_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordConclusion.not_first_record_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordConclusion.exact_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordConclusion.witness_of_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecordConclusion.refutation_iff_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Heat cc6eb81ddde2aee16ae314adad63e1b1433f001e3fd5e6e9a1e0b9a2e34bad07
+'Heat.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slab 1a4e67ed07f8ffe5fd1fa942659aa6cf825c5e4fb5e06852f4ec684a9fc992cc
+Mild a996bfa2c03014a17b55ead3ba0647d8a1105938943eadf5f9012f1fe48002db
+'Mild.integrable_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mild.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Endpoint fb0f2ccad247f16a935175a492ac55f4b70d33a933ad8ab73761408db962b10d
+'Heat.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Heat.free_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Heat.endLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+MildDerivative a73ada7c47690381125ac21d5ef8e63096698f9ca856d712348d27d93caa1299
+'Mild.path_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mild.backward_of_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+MildSlice 57e9033a280fe3c0af285703e4c155999f776e7e99342a9088246994393a10ab
+'Mild.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mild.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mild.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mild.onFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+MildHeat ad54b7947cc2be3edb932c950b3804450a488a9f2ef302aa42194c406d5242a6
+'Mild.heat_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+MildPoisson e6952bb0e5bacb9dd5d13352f38b03a5e673a7f298b454b741cd7184b5872c4c
+'Mild.poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pressure e7ae70f6d3f5079edd8540608f47d27336d57a7a74078a5f737ae0014e9a8944
+'Pressure.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pressure.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+PressureLimit 24943195ec2a293e0ecb1aa73aacd9db8a9a06f8c8f3f7fd765ec9606f6a59f2
+'Pressure.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pressure.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Mixed cea1e78b590e94d3738b64d6c82c93c42d0711bcaa0b3d71410fb5462d1748b0
+'Pressure.ibp₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer df549b678243d54e9a0fca1fc6729d36592db535a63976f74cbd02ba15cf2466
+'Pressure.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Identity afba2aeb37e3fb8fe10fb40e2da666c0dfbe0211d9448b06dcf453577dba4954
+'Pressure.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pressure.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pressure.from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstDifference faa1e0376d69fc4585d16a08b695e9a84bd1f3ac7a17dc07ba0f0f24ca09ea0f
+'FirstDifference.first_record_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local 90202f8d1cc9ec509c97fd9a9b5b63ff473f5f7e06f04b518bbd167a370ff159
+'LocalSlab.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.localTheory' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalFixed 75c7c979f4fffda04f7d6c9cfc159b08121dd9824986479ee141dd7027886852
+'LocalSlab.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.of_picard' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalMap 6bd41d58ee922d281b50dd81554554fa97875b54277b38af3f2f0a14f6600c81
+'LocalSlab.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.on_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.on_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.integral_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.mild_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.of_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalRegular b3454344e92aa82dc834eddea5556c888d5798a1482131406c7e5ff408dce3d7
+'LocalSlab.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.path_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.mild_periodic_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Consequences bb27a105b49421410b0e227cfd7fb1ec60d225819ed704b3298ecb6f4ca58cc1
+FirstRecord.h2_iff_bounded :
+  OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ FirstRecordBridge.BoundedSpeed
+FirstRecord.not_h2_iff_unbounded :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ Nonempty Peak.Flow
+FirstRecord.conditional_refutation (breakdown : Breakdown.BreakdownOnTorus)
+  (regularity : LocalSlab.Regularizes LocalSlab.actual) :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2
+'FirstRecord.mild_at_finite_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.h2_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.not_h2_iff_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.unique_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.conditional_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Obstruction 682dc85d0dc3570d2aa02b0b6083ba9dddb840ace7ee55644f8918006ed260bc
+FirstRecord.unit_failure_of_not_h2
+  (h : ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2) : FirstRecordBridge.UnitFailure
+FirstRecord.failure_iff (reg : FirstRecord.Reconstruction) :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ FirstRecordBridge.UnitFailure
+'FirstRecord.incompatible_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.unit_failure_of_not_h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.restart_of_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Certificate f3b120653dcbe7e351b3e21911c984a298f417b6094ded661932ea31bfa7dffc
+'ProfileCertificate.residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProfileCertificate.three_le_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProfileCertificate.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalTranslation e4b76c6f5b027d475f497e01d3f67c129d87bc7dd240509688200e304e89ed6d
+'LocalSlab.PeriodicData.orbit_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.smooth_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalSmooth 40ae1acbf96eb3413c625719c30256623b3bf6c12d23eba4d4df82d7d9385503
+'LocalSlab.cross_bilin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.N_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.smooth_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalSpatial 37cc73f24c39041eac0040ceba2564fdd838b00896f66f303d7b51f05e4bfcaa
+'LocalSlab.SpatiallySmooth.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.mild_smooth_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.short_of_bootstrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.of_bootstrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalDerivatives caa24b48f54bafd318b9223f22f7eba9f1b5aa26e9ffba50a73b095be600af12
+'LocalSlab.direction_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.SpatiallySmooth.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSlab.SpatiallySmooth.derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+MainResult 350ff6e42dae49a2eafe18bb28dbe5bf88fedcb937d8dbac93b4214a334552c6
+FirstDifference.first_record_H1 : OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H1
+FirstRecord.h2_iff_bounded :
+  OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ FirstRecordBridge.BoundedSpeed
+FirstRecord.not_h2_iff_unbounded :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2 ↔ Nonempty Peak.Flow
+LocalSlab.mild_smooth_exists :
+  ∃ δ > 0,
+    ∀ (a : Breakdown.Space → Breakdown.Space),
+      NavierStokes.InitialVelocityConditionPeriodic a →
+        ∀ (M : ℝ),
+          1 ≤ M →
+            (∀ (x : Breakdown.Space), ‖a x‖ ≤ M) →
+              ∀ T ∈ Set.Ioc 0 (δ / M ^ 2), ∃ u, ‖u‖ ≤ 2 * M ∧ LocalSlab.actual.P a T u = u ∧ LocalSlab.SpatiallySmooth u
+def LocalSlab.Bootstrap : Prop :=
+∀ (a : Breakdown.Space → Breakdown.Space),
+  NavierStokes.InitialVelocityConditionPeriodic a →
+    ∀ T > 0,
+      ∀ (u : LocalSlab.Path T),
+        LocalSlab.actual.P a T u = u →
+          LocalSlab.SpatiallySmooth u → ∃ v p, LocalSlab.Rep u v ∧ Restart.Solves a (Set.Ico 0 T) v p
+FirstRecord.from_breakdown (lift : LocalSlab.Bootstrap) (failure : Breakdown.BreakdownOnTorus) :
+  ¬OMA.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R2.H2
+'FirstRecord.restart_from_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.iff_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstRecord.from_breakdown' depends on axioms: [propext, Classical.choice, Quot.sound]
+Completed all 33 modules. 99 axiom reports checked.

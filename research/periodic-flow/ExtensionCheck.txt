@@ -1,0 +1,15 @@
+Exact 4406540642564ab7a7f4a3f9baafb1409878106f7ac7dc1b2eb5528f3679d092
+'CloseFlow.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finalist 5e42fa891cad5194abab0e460a4d4ef3ba9ecc696269230c39a949c87111f9b9
+(0, -74584)
+(0, -92322)
+'Finalist.valid' depends on axioms: [propext, Quot.sound]
+Speed dc6e3d27f02d9acd5d02a6f594c5701de4a3297cad892091e97e2c04c131b5b8
+'Speed.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clock 2289a03738061cd956c33019204718dd22190d04b7bbd7a3ef2cf213b38ebeb4
+'Clock.tick_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clock.of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clock.certificate_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clock.exact' depends on axioms: [propext, Classical.choice, Quot.sound]

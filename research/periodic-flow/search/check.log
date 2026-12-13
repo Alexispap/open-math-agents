@@ -1,0 +1,41 @@
+match trials.csv 0 125 -36014318/1953125
+match trials.csv 99 125 -7057964/1953125
+match trials.csv 166 125 78532684/1953125
+match trials.csv 3977 125 -11100876/1953125
+match trials.csv 166 343 1979327004/40353607
+match trials.csv 166 27 43864/729
+match trials.csv 166 64 3893769/65536
+match trials.csv 166 216 101014297/2519424
+match trials.csv 4566 125 -6159178/1953125
+match trials.csv 6107 125 8572438/1953125
+match trials.csv 7323 125 20902808/1953125
+match trials.csv 7785 125 81128284/1953125
+match trials.csv 7785 27 740038/19683
+match trials.csv 7785 64 2424537/65536
+match trials.csv 7785 216 52230677/1259712
+match trials.csv 8671 125 99469424/1953125
+match trials.csv 8966 125 -1242312/390625
+match trials.csv 9175 125 20253112/1953125
+match trials.csv 11422 125 -5801246/1953125
+match trials.csv 8671 27 1040824/19683
+match trials.csv 8671 64 1722769/32768
+match trials.csv 8671 216 256288841/5038848
+trials.csv 12729 [(27, 3), (64, 3), (125, 12288), (216, 3), (343, 384), (512, 3), (729, 36), (1331, 6), (2197, 3)]
+match pressure.csv 19/24/12/12 125 78404592/1953125
+match pressure.csv 19/24/12/12 27 13744/243
+match pressure.csv 19/24/12/12 64 916071/16384
+match pressure.csv 152/184/96/104 125 704505324/1953125
+match pressure.csv 152/184/96/104 27 10173268/19683
+match pressure.csv 152/184/96/104 64 8370965/16384
+pressure.csv 5912 [(27, 2), (64, 2), (125, 5680), (216, 2), (343, 192), (512, 2), (729, 24), (1024, 2), (1331, 4), (2197, 2)]
+match dyadic.csv 166 32 491233/8192
+match dyadic.csv 7785 32 613297/16384
+match dyadic.csv 8671 32 432513/8192
+match dyadic.csv 166 64 3893769/65536
+match dyadic.csv 7785 64 2424537/65536
+match dyadic.csv 8671 64 1722769/32768
+match dyadic.csv 166 128 21077613/524288
+match dyadic.csv 7785 128 43551133/1048576
+match dyadic.csv 8671 128 26699167/524288
+dyadic.csv 24 [(32, 3), (64, 3), (128, 3), (256, 3), (512, 3), (1024, 3), (2048, 3), (4096, 3)]
+37 exact comparisons passed

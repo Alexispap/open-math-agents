@@ -121,7 +121,7 @@ print(version, flush=True)
 if "version 4.27.0," not in version:
     raise SystemExit("Use Lean and Mathlib 4.27.0.")
 checked = 0
-modules = ['H2Inputs', 'Spatial', 'Bridge', 'Peak', 'Duhamel', 'Restart', 'Conclusion', 'Heat', 'Slab', 'Mild', 'Endpoint', 'MildDerivative', 'MildSlice', 'MildHeat', 'MildPoisson', 'Pressure', 'PressureLimit', 'Mixed', 'Transfer', 'Identity', 'FirstDifference', 'Local', 'LocalFixed', 'LocalMap', 'LocalRegular', 'Consequences', 'Obstruction', 'Certificate', 'LocalTranslation', 'LocalSmooth', 'LocalSpatial', 'LocalDerivatives', 'MainResult', 'Direct', 'Rate', 'Finite']
+modules = ['H2Inputs', 'Spatial', 'Bridge', 'Peak', 'Duhamel', 'Restart', 'Conclusion', 'Heat', 'Slab', 'Mild', 'Endpoint', 'MildDerivative', 'MildSlice', 'MildHeat', 'MildPoisson', 'Pressure', 'PressureLimit', 'Mixed', 'Transfer', 'Identity', 'FirstDifference', 'Local', 'LocalFixed', 'LocalMap', 'LocalRegular', 'Consequences', 'Obstruction', 'Certificate', 'LocalTranslation', 'LocalSmooth', 'LocalSpatial', 'LocalDerivatives', 'MainResult', 'Direct', 'Rate', 'Finite', 'Grid', 'Transverse', 'CompactJets', 'CloseFlow', 'PointBridge', 'Exact', 'Finalist', 'Speed', 'Clock']
 for mod in modules:
     src = build / (mod + ".lean")
     if not src.exists():
@@ -138,10 +138,10 @@ for mod in modules:
         raise SystemExit("Admitted proof")
     for line in proc.stdout.splitlines():
         if " depends on axioms:" in line:
-            if not line.endswith("[propext, Classical.choice, Quot.sound]"):
+            if not line.endswith(("[propext, Classical.choice, Quot.sound]", "[propext, Quot.sound]")):
                 raise SystemExit("Unexpected dependencies: "+line)
             checked += 1
-if checked != 108:
+if checked != 140:
     raise SystemExit(f"Unexpected number of axiom reports: {checked}")
 print(f"Completed all {len(modules)} modules. {checked} axiom reports checked.")
 tmp.cleanup()
